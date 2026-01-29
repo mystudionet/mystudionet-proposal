@@ -1,0 +1,2 @@
+# mystudionet-proposal
+Package Generator
